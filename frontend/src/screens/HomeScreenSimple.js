@@ -1,13 +1,19 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 // import { Link } from 'react-router-dom';
+import { useDispatch, useSelector } from 'react-redux';
+import { listProducts } from '../actions/productActions';
+import Product from '../components/product/Product';
+import Message from '../components/Message';
+import Loader from '../components/Loader';
 
 const HomeScreenSimple = () => {
+  const dispatch = useDispatch();
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
   // Sample PPE/Safety product data as fallback
-  const sampleProducts = [
+  const sampleProducts = useMemo(() => [
     {
       _id: '1',
       name: 'Safety Goggles - Anti-Fog',
@@ -68,7 +74,7 @@ const HomeScreenSimple = () => {
       rating: 4.3,
       numReviews: 15
     }
-  ];
+  ], []);
 
   useEffect(() => {
     const fetchProducts = async () => {
@@ -94,7 +100,7 @@ const HomeScreenSimple = () => {
     };
 
     fetchProducts();
-  }, [sampleProducts]);
+  }, []);
 
   if (loading) {
     return (
