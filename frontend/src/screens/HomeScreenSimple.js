@@ -86,9 +86,7 @@ const HomeScreenSimple = () => {
         }
       } catch (err) {
         console.log('Using sample data:', err.message);
-        useEffect(() => {
-          setProducts(sampleProducts);
-        }, [sampleProducts]);
+        setProducts(sampleProducts);
         setError('Using sample data - API not connected');
       } finally {
         setLoading(false);
