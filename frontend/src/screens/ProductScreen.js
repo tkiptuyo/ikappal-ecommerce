@@ -87,7 +87,7 @@ const ProductScreen = () => {
                 <div className="relative bg-white rounded-2xl shadow-lg overflow-hidden group">
                   <div className="aspect-square">
                     <img
-                      src={product.images && product.images[activeImageIndex] || product.image || 'https://via.placeholder.com/600x600/F3F4F6/9CA3AF?text=No+Image'}
+                      src={(product.images && product.images[activeImageIndex]) || product.image || 'https://via.placeholder.com/600x600/F3F4F6/9CA3AF?text=No+Image'}
                       alt={product.name}
                       className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                       onError={(e) => {

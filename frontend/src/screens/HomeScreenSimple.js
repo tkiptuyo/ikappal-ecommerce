@@ -94,7 +94,7 @@ const HomeScreenSimple = () => {
     };
 
     fetchProducts();
-  }, []);
+  }, [sampleProducts]);
 
   if (loading) {
     return (
