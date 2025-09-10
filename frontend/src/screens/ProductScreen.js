@@ -198,7 +198,11 @@ const ProductScreen = () => {
                     <div className="flex items-center">
                       <div className={`w-2 h-2 rounded-full mr-2 ${product.countInStock > 0 ? 'bg-green-500' : 'bg-red-500'}`}></div>
                       <span className={`font-medium ${product.countInStock > 0 ? 'text-green-600' : 'text-red-600'}`}>
-                        {product.countInStock > 0 ? `${product.countInStock} in stock` : 'Out of Stock'}
+                        {((product.countInStock > 0 && product.countInStock <= 10) || product.countInStock === 0) && (
+                          <span>
+                            {product.countInStock} in stock
+                          </span>
+                        )}
                       </span>
                     </div>
                   </div>

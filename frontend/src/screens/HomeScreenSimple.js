@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useEffect, useState } from 'react';
+// import { Link } from 'react-router-dom';
 
 const HomeScreenSimple = () => {
   const [products, setProducts] = useState([]);
@@ -86,7 +86,9 @@ const HomeScreenSimple = () => {
         }
       } catch (err) {
         console.log('Using sample data:', err.message);
-        setProducts(sampleProducts);
+        useEffect(() => {
+          setProducts(sampleProducts);
+        }, [sampleProducts]);
         setError('Using sample data - API not connected');
       } finally {
         setLoading(false);
