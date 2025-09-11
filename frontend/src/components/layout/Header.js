@@ -94,8 +94,7 @@ const Header = () => {
                 </svg>
               </div>
               <div className="hidden sm:block">
-                <span className="text-xl lg:text-2xl font-bold text-secondary">iKappal</span>
-                <span className="text-sm lg:text-base text-gray-600 block leading-none">East Africa</span>
+                <span className="text-xl lg:text-2xl font-bold text-secondary">iKappalSafety</span>
               </div>
             </Link>
           </div>
@@ -112,7 +111,7 @@ const Header = () => {
               <span>About</span>
             </Link>
             <Link 
-              to="/" 
+              to="/home" 
               className="btn-enhanced px-4 py-2 text-gray-700 hover:text-secondary hover:bg-secondary/5 rounded-lg transition-all duration-300 font-medium flex items-center space-x-2"
             >
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -308,7 +307,7 @@ const Header = () => {
               <span>About</span>
             </Link>
             <Link
-              to="/"
+              to="/home"
               className="flex items-center space-x-3 py-2 px-3 rounded-lg hover:bg-gray-100 transition-colors duration-200 text-gray-700"
               onClick={() => setIsMobileMenuOpen(false)}
             >

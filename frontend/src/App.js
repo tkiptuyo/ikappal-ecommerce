@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
 import './styles/animations.css';
@@ -28,7 +28,8 @@ const App = () => {
         <Header />
         <main className="py-8 px-4 sm:px-6 lg:px-8 min-h-main">
           <Routes>
-            <Route path="/" element={<HomeScreenSimple />} />
+            <Route path="/" element={<Navigate to="/about" replace />} />
+            <Route path="/home" element={<HomeScreenSimple />} />
             <Route path="/about" element={<AboutScreen />} />
             <Route path="/product/:id" element={<ProductScreen />} />
             <Route path="/cart" element={<CartScreen />} />
