@@ -224,13 +224,13 @@ const HomeScreenSimple = () => {
       </div>
 
       {/* Error Message */}
-      {error && (
+      {/* {error && (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="bg-yellow-100 border border-yellow-400 text-yellow-700 px-4 py-3 rounded">
             <p className="text-sm">{error}</p>
           </div>
         </div>
-      )}
+      )} */}
 
       {/* Search and Filter Section */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
