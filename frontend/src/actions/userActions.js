@@ -87,11 +87,11 @@ export const register = (name, email, password, companyName, companyType, taxId,
       type: USER_REGISTER_REQUEST,
     });
 
-    const config = {
-      headers: {
-        'Content-Type': 'application/json',
-      },
-    };
+    // const config = {
+    //   headers: {
+    //     'Content-Type': 'application/json',
+    //   },
+    // };
 
     // For now, simulate successful registration since backend is not available
     const data = {

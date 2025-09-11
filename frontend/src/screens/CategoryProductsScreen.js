@@ -5,7 +5,7 @@ import Product from '../components/product/Product';
 import Message from '../components/Message';
 import Loader from '../components/Loader';
 import Paginate from '../components/Paginate';
-import { listProductsByCategory } from '../actions/productActions';
+// import { listProductsByCategory } from '../actions/productActions';
 
 const CategoryProductsScreen = () => {
   const { category, priority, pageNumber = 1 } = useParams();
