@@ -1,0 +1,582 @@
+[
+  {
+    "_id": "ppe_001",
+    "name": "Chemical Resistant Coverall Suit",
+    "price": 115,
+    "description": "Type 3 chemical protective suit with sealed seams. Protection against liquid chemicals and hazardous materials.",
+    "brand": "ChemShield",
+    "category": "Body Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Chemical+Suit"
+    ],
+    "countInStock": 12,
+    "rating": 4.5,
+    "numReviews": 18,
+    "priority": "Specialized",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_002",
+    "name": "Emergency Eyewash Station Portable",
+    "price": 83,
+    "description": "Portable eyewash station with 16-gallon capacity. Gravity-fed system for emergency eye irrigation.",
+    "brand": "EyeFlush",
+    "category": "Emergency Equipment",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Eyewash+Station"
+    ],
+    "countInStock": 6,
+    "rating": 4.8,
+    "numReviews": 9,
+    "priority": "Emergency Ready",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_003",
+    "name": "First Aid Kit - 50 Person Capacity",
+    "price": 124,
+    "description": "Comprehensive first aid kit for workplace safety. OSHA compliant with metal case.",
+    "brand": "MedReady",
+    "category": "Emergency Equipment",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=First+Aid+Kit"
+    ],
+    "countInStock": 12,
+    "rating": 4.6,
+    "numReviews": 20,
+    "priority": "Workplace Essential",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_004",
+    "name": "Anti-Fog Safety Goggles with Vent",
+    "price": 83,
+    "description": "Polycarbonate lens safety goggles with anti-fog coating. Indirect ventilation system prevents fogging.",
+    "brand": "ClearVision",
+    "category": "Eye Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Safety+Goggles"
+    ],
+    "countInStock": 35,
+    "rating": 4.6,
+    "numReviews": 24,
+    "priority": "Clear Vision",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_005",
+    "name": "Safety Harness with Lanyard",
+    "price": 155,
+    "description": "Full body safety harness with shock-absorbing lanyard. ANSI Z359.11 compliant for fall protection.",
+    "brand": "FallSafe",
+    "category": "Fall Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Safety+Harness"
+    ],
+    "countInStock": 14,
+    "rating": 4.7,
+    "numReviews": 23,
+    "priority": "Height Safety",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_006",
+    "name": "Disposable Shoe Covers - Box of 100",
+    "price": 171,
+    "description": "Non-slip disposable shoe covers with elastic opening. Waterproof and tear-resistant.",
+    "brand": "StepSafe",
+    "category": "Foot Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Shoe+Covers"
+    ],
+    "countInStock": 40,
+    "rating": 4.3,
+    "numReviews": 16,
+    "priority": "Cleanroom Ready",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_007",
+    "name": "Steel Toe Safety Boots - Size 8-12",
+    "price": 180,
+    "description": "Composite toe safety boots with slip-resistant sole. Meets ASTM F2413 standards for impact and compression.",
+    "brand": "WorkMaster",
+    "category": "Foot Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Safety+Boots"
+    ],
+    "countInStock": 18,
+    "rating": 4.4,
+    "numReviews": 22,
+    "priority": "Popular",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_008",
+    "name": "Aadishwar Creations Solid Protective Men's Gloves",
+    "price": 299.0,
+    "description": "Key Features of Aadishwar Creations Solid Protective Men's Gloves Fabric: Cotton Brand Color: Blue,Specifications of Aadishwar Creations Solid Protective Men's Gloves Glove Details Fabric Cotton Type ...",
+    "brand": "Aadishwar Creations",
+    "category": "Hand Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/glove/u/d/g/hgm72-aadishwar-creations-l-1000x1000-imaehmgweeqz97uf.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_gloves",
+    "original_category": "[\"Clothing >> Men's Clothing >> Accessories & Combo Sets >> Gloves >> Aadishwar Creations Gloves >> Aadishwar Creations Solid Protective Men's Gloves\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_009",
+    "name": "Traditions Printed Protective Men's Gloves",
+    "price": 399.0,
+    "description": "Key Features of Traditions Printed Protective Men's Gloves Fabric: Cotton Brand Color: Red and Black,Specifications of Traditions Printed Protective Men's Gloves Glove Details Fabric Cotton Type Prote...",
+    "brand": "Traditions",
+    "category": "Hand Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/glove/y/y/h/glove18-traditions-l-original-imaee8f3nhv2fdwa.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_gloves",
+    "original_category": "[\"Clothing >> Men's Clothing >> Accessories & Combo Sets >> Gloves >> Traditions Gloves >> Traditions Printed Protective Men's Gloves\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_010",
+    "name": "Traditions Printed Protective Men's Gloves",
+    "price": 399.0,
+    "description": "Key Features of Traditions Printed Protective Men's Gloves Fabric: Cotton Brand Color: Black,Specifications of Traditions Printed Protective Men's Gloves Glove Details Fabric Cotton Type Protective Gl...",
+    "brand": "Traditions",
+    "category": "Hand Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/glove/q/3/h/glove20-traditions-l-original-imaee8f3z5zp6xhs.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_gloves",
+    "original_category": "[\"Clothing >> Men's Clothing >> Accessories & Combo Sets >> Gloves >> Traditions Gloves >> Traditions Printed Protective Men's Gloves\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_011",
+    "name": "Saviour HPSAVTHG Tough Hat Green Fire Fighting Helmet",
+    "price": 165.0,
+    "description": "Saviour HPSAVTHG Tough Hat Green Fire Fighting Helmet (Size - M)\n                         Price: Rs. 165\n\t\t\t\t\n\t\t\tSaviour Tough Hat Industrial Helmet made of high impact, Heat and Chemical resistant HD...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/v/n/f/hpsavthg-saviour-m-1100x1100-imaecqntwtrh7hba.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_012",
+    "name": "Saviour HPSAVTHB Saviour Tough Hat \u2013Blue Construction Helmet",
+    "price": 165.0,
+    "description": "Saviour HPSAVTHB Saviour Tough Hat \u2013Blue Construction Helmet (Size - M)\n                         Price: Rs. 165\n\t\t\t\t\n\t\t\tSaviour Tough Hat Industrial Helmet made of high impact, Heat and Chemical resis...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/m/d/z/hpsavthrb-saviour-m-1100x1100-imaecqz48rrfzcty.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_013",
+    "name": "Saviour HPSAV VG W Saviour Vanguard -White Construction Helmet",
+    "price": 173.0,
+    "description": "Saviour HPSAV VG W Saviour Vanguard -White Construction Helmet (Size - M)\n                         Price: Rs. 173\n\t\t\t\t\n\t\t\tSaviour Vanguard Industrial Helmet made of high impact, Heat and Chemical resi...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/2/t/d/hpsav-vg-w-saviour-m-1100x1100-imaecrkhsvtyzrsg.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_014",
+    "name": "Saviour HPSAV VG Y Vanguard -Yellow Construction Helmet",
+    "price": 173.0,
+    "description": "Saviour HPSAV VG Y Vanguard -Yellow Construction Helmet (Size - M)\n                         Price: Rs. 173\n\t\t\t\t\n\t\t\tSaviour Vanguard Industrial Helmet made of high impact, Heat and Chemical resistant H...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/v/y/7/hpsav-vg-y-saviour-m-1100x1100-imaecqq896eupcqg.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_015",
+    "name": "Saviour HPSAVTHRY Tough Hat With Ratchet -Yellow Fire Fighting Helmet",
+    "price": 180.0,
+    "description": "Saviour HPSAVTHRY Tough Hat With Ratchet -Yellow Fire Fighting Helmet (Size - M)\n                         Price: Rs. 180\n\t\t\t\t\n\t\t\tSaviour Tough Hat Industrial Helmet Made Of High Impact, Heat And Chemi...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img5a.flixcart.com/image/safety-helmet/z/k/v/hpsavthy-saviour-m-1100x1100-imaecqz4bsqwvraa.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_016",
+    "name": "Saviour HPSAVTHRB Tough Hat with Ratchet -Blue Fire Fighting Helmet",
+    "price": 180.0,
+    "description": "Saviour HPSAVTHRB Tough Hat with Ratchet -Blue Fire Fighting Helmet (Size - M)\n                         Price: Rs. 180\n\t\t\t\t\n\t\t\tSaviour Tough Hat Industrial Helmet made of high impact, Heat and Chemica...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/m/d/z/hpsavthrb-saviour-m-1100x1100-imaecqz48rrfzcty.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_017",
+    "name": "Saviour HPSAVTHRW Saviour Tough Hat With Ratchet -White Fire Fighting Helmet",
+    "price": 180.0,
+    "description": "Saviour HPSAVTHRW Saviour Tough Hat With Ratchet -White Fire Fighting Helmet (Size - M)\n                         Price: Rs. 180\n\t\t\t\t\n\t\t\tSaviour Tough Hat Industrial Helmet made of high impact, Heat an...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img5a.flixcart.com/image/safety-helmet/u/c/2/hpsavthrw-saviour-m-1100x1100-imaecrpgmpzyexyg.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_018",
+    "name": "Saviour HPSAV F SS1 G Saviour Freedom HDPE -Green Construction Helmet",
+    "price": 309.0,
+    "description": "Saviour HPSAV F SS1 G Saviour Freedom HDPE -Green Construction Helmet (Size - M)\n                         Price: Rs. 309\n\t\t\t\t\n\t\t\tSaviour Freedom Industrial Helmet made from HDPEPolymer with inside 8 p...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/g/t/g/hpsav-f-ss1-g-saviour-m-1100x1100-imaecqq7yvj8gvyt.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_019",
+    "name": "Saviour HPSAV F SS1 W Saviour Freedom HDPE -White Construction Helmet",
+    "price": 309.0,
+    "description": "Buy Saviour HPSAV F SS1 W Saviour Freedom HDPE -White Construction Helmet for Rs.309 online. Saviour HPSAV F SS1 W Saviour Freedom HDPE -White Construction Helmet at best prices with FREE shipping & c...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/a/r/u/hpsav-fr-ss1-w-saviour-m-1100x1100-imaecqq4ths4phh2.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_020",
+    "name": "Saviour HPSAV F SS1 B Freedom HDPE -Blue Construction Helmet",
+    "price": 309.0,
+    "description": "Buy Saviour HPSAV F SS1 B Freedom HDPE -Blue Construction Helmet for Rs.309 online. Saviour HPSAV F SS1 B Freedom HDPE -Blue Construction Helmet at best prices with FREE shipping & cash on delivery. O...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img5a.flixcart.com/image/safety-helmet/z/9/8/hpsav-fr-ss1-b-saviour-m-1100x1100-imaecqq5gk89fcsb.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_021",
+    "name": "Saviour Hpsav FR SS1 Y Saviour Freedom with Ratchet HDPE -Yellow Construction Helmet",
+    "price": 328.0,
+    "description": "Saviour Hpsav FR SS1 Y Saviour Freedom with Ratchet HDPE -Yellow Construction Helmet (Size - M)\n                         Price: Rs. 328\n\t\t\t\t\n\t\t\tSaviour Freedom Industrial Helmet made from HDPEPolymer ...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/e/h/j/hpsav-f-ss1-y-saviour-m-1100x1100-imaecqq5ufxjmgzf.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_022",
+    "name": "Saviour HPSAV F SS1 Y Freedom Hdpe Yellow Construction Helmet",
+    "price": 328.0,
+    "description": "Saviour HPSAV F SS1 Y Freedom Hdpe Yellow Construction Helmet (Size - M)\n                         Price: Rs. 328\n\t\t\t\t\n\t\t\tSaviour Freedom Industrial Helmet made from HDPEPolymer with inside 8 point Tex...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/e/h/j/hpsav-f-ss1-y-saviour-m-1100x1100-imaecqq5ufxjmgzf.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_023",
+    "name": "Saviour HPSAV FR SS1 RE Freedom With Ratchet Red Construction Helmet",
+    "price": 328.0,
+    "description": "Saviour HPSAV FR SS1 RE Freedom With Ratchet Red Construction Helmet (Size - M)\n                         Price: Rs. 328\n\t\t\t\t\n\t\t\tSaviour Freedom Industrial Helmet made from HDPEPolymer with inside 8 po...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img5a.flixcart.com/image/safety-helmet/s/z/s/hpsav-fr-ss1-re-saviour-m-1100x1100-imaecqq4dc8yh8yf.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_024",
+    "name": "Saviour HPSAV FR SS1 G Saviour Freedom With Ratchet Hdpe -Green Construction Helmet",
+    "price": 328.0,
+    "description": "Saviour HPSAV FR SS1 G Saviour Freedom With Ratchet Hdpe -Green Construction Helmet (Size - M)\n                         Price: Rs. 328\n\t\t\t\t\n\t\t\tSaviour Freedom Industrial Helmet made from HDPEPolymer w...",
+    "brand": "Saviour",
+    "category": "Head Protection",
+    "images": [
+      "http://img6a.flixcart.com/image/safety-helmet/f/c/n/hpsav-fr-ss1-g-saviour-m-1100x1100-imaecqq5hmygtmdd.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "safety_helmet",
+    "original_category": "[\"Tools & Hardware >> Tools >> Tool Accessories >> Safety Gear >> Safety Helmets\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_025",
+    "name": "Foam Ear Plugs - Box of 200 Pairs",
+    "price": 37,
+    "description": "Soft foam ear plugs with 33dB noise reduction rating. Comfortable for extended wear.",
+    "brand": "QuietZone",
+    "category": "Hearing Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Ear+Plugs"
+    ],
+    "countInStock": 60,
+    "rating": 4.4,
+    "numReviews": 19,
+    "priority": "Bulk Pack",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_026",
+    "name": "Knee Pads with Gel Cushioning",
+    "price": 118,
+    "description": "Professional knee pads with gel cushioning and adjustable straps. Non-slip cap for stability.",
+    "brand": "KneeGuard",
+    "category": "Knee Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Knee+Pads"
+    ],
+    "countInStock": 20,
+    "rating": 4.5,
+    "numReviews": 17,
+    "priority": "Comfort Plus",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_027",
+    "name": "Disposable Lab Coats - Pack of 10",
+    "price": 84,
+    "description": "Polypropylene lab coats with elastic cuffs and snap front closure. Fluid resistant and breathable.",
+    "brand": "LabSafe",
+    "category": "Laboratory Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Lab+Coats"
+    ],
+    "countInStock": 30,
+    "rating": 4.3,
+    "numReviews": 15,
+    "priority": "Laboratory Essential",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_028",
+    "name": "Lockout/Tagout Kit - Electrical",
+    "price": 39,
+    "description": "Complete electrical LOTO kit with padlocks, tags, and circuit breaker lockouts. OSHA compliant.",
+    "brand": "LockSafe",
+    "category": "Lockout/Tagout",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=LOTO+Kit"
+    ],
+    "countInStock": 10,
+    "rating": 4.7,
+    "numReviews": 13,
+    "priority": "Safety Compliance",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_029",
+    "name": "N95 Respirator Masks - Pack of 20",
+    "price": 32,
+    "description": "NIOSH-approved N95 filtering facepiece respirator. 95% filtration efficiency against airborne particles.",
+    "brand": "RespiCare",
+    "category": "Respiratory Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=N95+Masks"
+    ],
+    "countInStock": 40,
+    "rating": 4.7,
+    "numReviews": 45,
+    "priority": "Medical Grade",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_030",
+    "name": "Full Face Respirator with P100 Filters",
+    "price": 104,
+    "description": "Silicone full face respirator with P100 particulate filters. Protection against dust, mist, and fumes.",
+    "brand": "AirPure",
+    "category": "Respiratory Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Full+Face+Respirator"
+    ],
+    "countInStock": 8,
+    "rating": 4.8,
+    "numReviews": 12,
+    "priority": "Professional Grade",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_031",
+    "name": "Hoffrichter Therapy Tube Without Sensor For Respiratory Exerciser",
+    "price": 5200.0,
+    "description": "Hoffrichter Therapy Tube Without Sensor For Respiratory Exerciser (Pack of 1) Price: Rs. 5,200 For CPAP / BIPAP Machines Therapy Tube.,Specifications of Hoffrichter Therapy Tube Without Sensor For Res...",
+    "brand": "Hoffrichter",
+    "category": "Respiratory Protection",
+    "images": [
+      "http://img5a.flixcart.com/image/respiratory-exerciser/f/r/m/therapy-tube-hoffrichter-1-1100x1100-imaegf4gqwcu2erm.jpeg"
+    ],
+    "countInStock": 20,
+    "rating": 4.3,
+    "numReviews": 12,
+    "priority": "Industrial Grade",
+    "ppe_type": "respirator",
+    "original_category": "[\"Beauty and Personal Care >> Health Care >> Health Care Devices >> Respiratory Exercisers >> Hoffrichter Respiratory Exercisers >> Hoffrichter Therapy Tube Without Sensor For Resp...\"]",
+    "source": "Flipkart Dataset"
+  },
+  {
+    "_id": "ppe_032",
+    "name": "Reflective Safety Tape - 2\" x 150ft",
+    "price": 98,
+    "description": "High-intensity reflective tape for marking hazards and equipment. Weather-resistant adhesive.",
+    "brand": "ReflectMax",
+    "category": "Visibility Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Reflective+Tape"
+    ],
+    "countInStock": 35,
+    "rating": 4.4,
+    "numReviews": 18,
+    "priority": "Marking Solution",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_033",
+    "name": "High-Visibility Safety Vest - Class 2",
+    "price": 175,
+    "description": "ANSI Class 2 high-visibility vest with reflective stripes. Breathable mesh fabric for comfort.",
+    "brand": "VisGuard",
+    "category": "Visibility Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Hi-Vis+Vest"
+    ],
+    "countInStock": 45,
+    "rating": 4.5,
+    "numReviews": 31,
+    "priority": "Construction Standard",
+    "source": "Generated - Category Fill"
+  },
+  {
+    "_id": "ppe_034",
+    "name": "Welding Helmet Auto-Darkening",
+    "price": 37,
+    "description": "Auto-darkening welding helmet with shade 9-13 adjustment. Solar powered with backup battery.",
+    "brand": "WeldPro",
+    "category": "Welding Protection",
+    "images": [
+      "https://via.placeholder.com/400x300/002f6c/FFFFFF?text=Welding+Helmet"
+    ],
+    "countInStock": 15,
+    "rating": 4.6,
+    "numReviews": 21,
+    "priority": "Welding Essential",
+    "source": "Generated - Category Fill"
+  }
+]

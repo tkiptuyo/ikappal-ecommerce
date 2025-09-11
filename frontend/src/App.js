@@ -5,6 +5,8 @@ import Footer from './components/layout/Footer';
 import './styles/animations.css';
 import HomeScreenSimple from './screens/HomeScreenSimple';
 import AboutScreen from './screens/AboutScreen';
+import ContactScreen from './screens/ContactScreen';
+import AdminDashboard from './screens/AdminDashboard';
 import ProductScreen from './screens/ProductScreen';
 import CartScreen from './screens/CartScreen';
 import LoginScreen from './screens/LoginScreen';
@@ -31,6 +33,8 @@ const App = () => {
             <Route path="/" element={<Navigate to="/about" replace />} />
             <Route path="/home" element={<HomeScreenSimple />} />
             <Route path="/about" element={<AboutScreen />} />
+            <Route path="/contact" element={<ContactScreen />} />
+            <Route path="/admin" element={<AdminDashboard />} />
             <Route path="/product/:id" element={<ProductScreen />} />
             <Route path="/cart" element={<CartScreen />} />
             <Route path="/cart/:id" element={<CartScreen />} />

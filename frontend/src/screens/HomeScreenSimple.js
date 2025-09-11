@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo } from 'react';
-// import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 // import { useDispatch, useSelector } from 'react-redux';
 // import { listProducts } from '../actions/productActions';
 // import Product from '../components/product/Product';
@@ -9,6 +9,9 @@ import React, { useState, useEffect, useMemo } from 'react';
 const HomeScreenSimple = () => {
   // const dispatch = useDispatch();
   const [products, setProducts] = useState([]);
+  const [filteredProducts, setFilteredProducts] = useState([]);
+  const [searchTerm, setSearchTerm] = useState('');
+  const [selectedCategory, setSelectedCategory] = useState('All');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
@@ -16,102 +19,183 @@ const HomeScreenSimple = () => {
   const sampleProducts = useMemo(() => [
     {
       _id: '1',
-      name: 'Safety Goggles - Anti-Fog',
-      price: 45,
+      name: '3M Safety Goggles - Chemical Splash Protection',
+      brand: '3M',
       image: '/images/safety-goggles.jpg',
       category: 'Eye Protection',
-      countInStock: 25,
-      rating: 4.7,
-      numReviews: 18
+      countInStock: 150,
+      rating: 4.8,
+      numReviews: 24,
+      description: 'Professional grade safety goggles with anti-fog coating and chemical splash protection for laboratory and industrial use.'
     },
     {
       _id: '2',
-      name: 'Nitrile Gloves (Box of 100)',
-      price: 35,
+      name: 'Nitrile Examination Gloves (Box of 100)',
+      brand: 'Top Glove',
       image: '/images/nitrile-gloves.jpg',
       category: 'Hand Protection',
-      countInStock: 50,
-      rating: 4.5,
-      numReviews: 32
+      countInStock: 500,
+      rating: 4.6,
+      numReviews: 89,
+      description: 'Powder-free nitrile examination gloves offering superior chemical resistance and tactile sensitivity.'
     },
     {
       _id: '3',
       name: 'N95 Respirator Masks (Pack of 20)',
-      price: 28,
+      brand: 'Honeywell',
       image: '/images/n95-masks.jpg',
       category: 'Respiratory Protection',
-      countInStock: 40,
-      rating: 4.8,
-      numReviews: 45
+      countInStock: 200,
+      rating: 4.7,
+      numReviews: 156,
+      description: 'NIOSH-approved N95 filtering facepiece respirators providing 95% filtration efficiency against airborne particles.'
     },
     {
       _id: '4',
-      name: 'Chemical Resistant Suit',
-      price: 125,
-      image: '/images/chemical-suit.jpg',
-      category: 'Chemical Suits',
-      countInStock: 12,
-      rating: 4.6,
-      numReviews: 8
+      name: 'Steel Toe Safety Boots',
+      brand: 'Caterpillar',
+      image: '/images/safety-boots.jpg',
+      category: 'Foot Protection',
+      countInStock: 75,
+      rating: 4.5,
+      numReviews: 43,
+      description: 'Durable steel toe safety boots with slip-resistant sole and electrical hazard protection.'
     },
     {
       _id: '5',
-      name: 'Steel Toe Safety Boots',
-      price: 89,
-      image: '/images/safety-boots.jpg',
-      category: 'Foot Protection',
-      countInStock: 18,
+      name: 'Hard Hat with Chin Strap',
+      brand: 'MSA',
+      image: '/images/hard-hat.jpg',
+      category: 'Head Protection',
+      countInStock: 120,
       rating: 4.4,
-      numReviews: 22
+      numReviews: 67,
+      description: 'ANSI-compliant hard hat with 4-point suspension system and adjustable chin strap for secure fit.'
     },
     {
       _id: '6',
       name: 'Disposable Lab Coats (Pack of 10)',
-      price: 42,
+      brand: 'DuPont',
       image: '/images/lab-coats.jpg',
       category: 'Disposables',
       countInStock: 30,
       rating: 4.3,
-      numReviews: 15
+      numReviews: 15,
+      description: 'Lightweight disposable lab coats with snap front closure and three pockets for laboratory use.'
+    },
+    {
+      _id: '7',
+      name: 'Noise Cancelling Ear Muffs',
+      brand: 'Howard Leight',
+      image: '/images/ear-muffs.jpg',
+      category: 'Hearing Protection',
+      countInStock: 85,
+      rating: 4.6,
+      numReviews: 32,
+      description: 'Professional grade hearing protection with 30dB noise reduction rating for industrial environments.'
+    },
+    {
+      _id: '8',
+      name: 'Chemical Resistant Suit',
+      brand: 'Lakeland',
+      image: '/images/chemical-suit.jpg',
+      category: 'Chemical Suits',
+      countInStock: 25,
+      rating: 4.8,
+      numReviews: 18,
+      description: 'Full body chemical protection suit with sealed seams and elastic wrists for hazardous material handling.'
+    },
+    {
+      _id: '9',
+      name: 'Fire Retardant Jacket',
+      brand: 'Bulwark',
+      image: '/images/fire-jacket.jpg',
+      category: 'Fire Protection',
+      countInStock: 40,
+      rating: 4.7,
+      numReviews: 14,
+      description: 'Flame resistant jacket meeting NFPA 2112 standards for protection against flash fire hazards.'
+    },
+    {
+      _id: '10',
+      name: 'Safety Harness - Full Body',
+      brand: 'Miller',
+      image: '/images/safety-harness.jpg',
+      category: 'Fall Protection',
+      countInStock: 60,
+      rating: 4.9,
+      numReviews: 28,
+      description: 'Full body safety harness with dorsal and frontal D-rings for fall arrest and positioning applications.'
+    },
+    {
+      _id: '11',
+      name: 'Cut Resistant Gloves Level 5',
+      brand: 'HexArmor',
+      image: '/images/cut-gloves.jpg',
+      category: 'Hand Protection',
+      countInStock: 180,
+      rating: 4.5,
+      numReviews: 76,
+      description: 'ANSI Level 5 cut resistant gloves with superior grip and dexterity for handling sharp materials.'
+    },
+    {
+      _id: '12',
+      name: 'Face Shield with Anti-Fog Coating',
+      brand: 'Uvex',
+      image: '/images/face-shield.jpg',
+      category: 'Eye Protection',
+      countInStock: 95,
+      rating: 4.4,
+      numReviews: 41,
+      description: 'Clear polycarbonate face shield with anti-fog coating providing full face protection from splashes.'
     }
   ], []);
 
   useEffect(() => {
-    const fetchProducts = async () => {
+    // Immediate loading without async operations
+    const adminProducts = localStorage.getItem('adminProducts');
+    if (adminProducts) {
       try {
-        setLoading(true);
-        setError(null);
-        
-        const response = await fetch('https://ikappalec-72tkhac0r-tkiprutos-projects.vercel.app/api/products');
-        
-        if (response.ok) {
-          const data = await response.json();
-          setProducts(data.products || sampleProducts);
-        } else {
-          throw new Error('API not available');
+        const parsedProducts = JSON.parse(adminProducts);
+        if (parsedProducts.length > 0) {
+          setProducts(parsedProducts);
+          setFilteredProducts(parsedProducts);
+          return;
         }
-      } catch (err) {
-        console.log('Using sample data:', err.message);
-        setProducts(sampleProducts);
-        setError('Using sample data - API not connected');
-      } finally {
-        setLoading(false);
+      } catch (error) {
+        console.log('Error parsing admin products:', error);
       }
-    };
-
-    fetchProducts();
+    }
+    
+    // Use sample products immediately
+    setProducts(sampleProducts);
+    setFilteredProducts(sampleProducts);
   }, [sampleProducts]);
 
-  if (loading) {
-    return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-        <div className="text-center">
-          <div className="animate-spin rounded-full h-32 w-32 border-b-2 border-blue-600 mx-auto"></div>
-          <p className="mt-4 text-lg text-gray-600">Loading IKappal products...</p>
-        </div>
-      </div>
-    );
-  }
+  // Filter products based on search and category
+  useEffect(() => {
+    let filtered = products;
+    
+    if (searchTerm) {
+      filtered = filtered.filter(product => 
+        product.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        product.category.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        product.brand?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        product.description?.toLowerCase().includes(searchTerm.toLowerCase())
+      );
+    }
+    
+    if (selectedCategory !== 'All') {
+      filtered = filtered.filter(product => product.category === selectedCategory);
+    }
+    
+    setFilteredProducts(filtered);
+  }, [products, searchTerm, selectedCategory]);
+
+  // Get unique categories
+  const categories = ['All', ...new Set(products.map(p => p.category))];
+
+  // Remove loading state entirely for instant display
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -128,12 +212,12 @@ const HomeScreenSimple = () => {
               Professional PPE, safety equipment, and protective gear.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+              <a href="#products" className="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors text-center">
                 Shop Now
-              </button>
-              <button className="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+              </a>
+              <Link to="/about" className="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors text-center">
                 Learn More
-              </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -148,39 +232,74 @@ const HomeScreenSimple = () => {
         </div>
       )}
 
-      {/* Categories Section */}
+      {/* Search and Filter Section */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Shop by Category</h2>
-          <p className="text-lg text-gray-600">Find exactly what you're looking for</p>
+        <div className="text-center mb-8">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">Find Your Safety Equipment</h2>
+          <p className="text-lg text-gray-600">Search through our {products.length} professional PPE products</p>
         </div>
         
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
-          {[
-            { name: 'Eye Protection', icon: '👓' },
-            { name: 'Hand Protection', icon: '🧤' },
-            { name: 'Respiratory Protection', icon: '😷' },
-            { name: 'Chemical Suits', icon: '🥽' }
-          ].map((category) => (
-            <div key={category.name} className="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-lg transition-shadow cursor-pointer">
-              <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <span className="text-2xl">{category.icon}</span>
-              </div>
-              <h3 className="font-semibold text-gray-900">{category.name}</h3>
-            </div>
+        {/* Search Bar */}
+        <div className="max-w-2xl mx-auto mb-8">
+          <div className="relative">
+            <input
+              type="text"
+              placeholder="Search products, brands, categories..."
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              className="w-full px-4 py-3 pl-12 pr-4 text-gray-900 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+            <svg className="absolute left-4 top-3.5 h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+        
+        {/* Category Filter */}
+        <div className="flex flex-wrap justify-center gap-2 mb-8">
+          {categories.map((category) => (
+            <button
+              key={category}
+              onClick={() => setSelectedCategory(category)}
+              className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
+                selectedCategory === category
+                  ? 'bg-blue-600 text-white'
+                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              }`}
+            >
+              {category} {category !== 'All' && `(${products.filter(p => p.category === category).length})`}
+            </button>
           ))}
+        </div>
+        
+        {/* Results Count */}
+        <div className="text-center mb-6">
+          <p className="text-gray-600">
+            Showing {filteredProducts.length} of {products.length} products
+            {searchTerm && ` for "${searchTerm}"`}
+            {selectedCategory !== 'All' && ` in ${selectedCategory}`}
+          </p>
         </div>
       </div>
 
       {/* Products Section */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div id="products" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Featured Products</h2>
-          <p className="text-lg text-gray-600">Discover our most popular items</p>
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">Safety Products</h2>
+          <p className="text-lg text-gray-600">Professional PPE from trusted suppliers</p>
         </div>
         
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {products.map((product) => (
+        {filteredProducts.length === 0 ? (
+          <div className="text-center py-12">
+            <svg className="w-16 h-16 text-gray-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.172 16.172a4 4 0 015.656 0M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <p className="text-gray-500 text-lg mb-4">No products found</p>
+            <p className="text-gray-400">Try adjusting your search or filter criteria</p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            {filteredProducts.map((product) => (
             <div key={product._id} className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
               <div className="h-48 bg-gray-200 flex items-center justify-center">
                 <span className="text-gray-500 text-4xl">🛡️</span>
@@ -208,7 +327,7 @@ const HomeScreenSimple = () => {
                     <span className="text-sm font-semibold text-green-700">WhatsApp to Order</span>
                   </div>
                   <a
-                    href={`https://wa.me/254710140890?text=Hello%20iKappalSafety!%20I'm%20interested%20in%20${encodeURIComponent(product.name)}.%20Please%20send%20me%20pricing%20and%20availability%20information.`}
+                    href={`https://wa.me/254710140890?text=Hello%20iKappalSafety!%0A%0AI'm%20interested%20in%20the%20following%20product:%0A%0A%F0%9F%93%A6%20Product:%20${encodeURIComponent(product.name)}%0A%F0%9F%8F%B7%20Brand:%20${encodeURIComponent(product.brand || 'Professional')}%0A%F0%9F%93%9D%20Category:%20${encodeURIComponent(product.category)}%0A%E2%AD%90%20Rating:%20${product.rating}/5%20(${product.numReviews}%20reviews)%0A%F0%9F%93%9B%20Description:%20${encodeURIComponent(product.description || 'Professional safety equipment')}%0A%0APlease%20provide:%0A%EF%B8%8F%20Current%20pricing%0A%EF%B8%8F%20Availability%20status%0A%EF%B8%8F%20Delivery%20options%0A%EF%B8%8F%20Bulk%20pricing%20(if%20applicable)%0A%0AThank%20you!`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition-colors"
@@ -224,7 +343,8 @@ const HomeScreenSimple = () => {
               </div>
             </div>
           ))}
-        </div>
+          </div>
+        )}
       </div>
 
       {/* Features Section */}

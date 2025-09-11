@@ -197,14 +197,14 @@ const Header = () => {
                             Users
                           </Link>
                           <Link
-                            to="/admin/productlist"
+                            to="/admin"
                             className="flex items-center px-4 py-2 text-sm text-gray-700 hover:bg-gray-50"
                             onClick={() => setIsUserMenuOpen(false)}
                           >
                             <svg className="w-4 h-4 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
                             </svg>
-                            Products
+                            Admin Dashboard
                           </Link>
                           <Link
                             to="/admin/orderlist"
@@ -369,14 +369,14 @@ const Header = () => {
                       <span>Users</span>
                     </Link>
                     <Link
-                      to="/admin/productlist"
+                      to="/admin"
                       className="flex items-center space-x-3 py-2 px-3 rounded-lg hover:bg-gray-100 transition-colors duration-200 text-gray-700"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
                       </svg>
-                      <span>Products</span>
+                      <span>Admin Dashboard</span>
                     </Link>
                     <Link
                       to="/admin/orderlist"

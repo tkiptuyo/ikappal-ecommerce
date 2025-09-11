@@ -75,7 +75,7 @@ const Product = ({ product }) => {
         
         <div className="space-y-3">
           <a
-            href={`https://wa.me/254710140890?text=Hello%20iKappalSafety!%20I'm%20interested%20in%20${encodeURIComponent(product.name)}.%20Please%20send%20me%20pricing%20and%20availability%20information.`}
+            href={`https://wa.me/254710140890?text=Hello%20iKappalSafety!%0A%0AI'm%20interested%20in%20the%20following%20product:%0A%0A📦%20Product:%20${encodeURIComponent(product.name)}%0A🏷️%20Brand:%20${encodeURIComponent(product.brand)}%0A📂%20Category:%20${encodeURIComponent(product.category)}%0A⭐%20Rating:%20${product.rating}/5%20(${product.numReviews}%20reviews)%0A📋%20Description:%20${encodeURIComponent(product.description || 'Professional safety equipment')}%0A%0APlease%20provide:%0A✅%20Current%20pricing%0A✅%20Availability%20status%0A✅%20Delivery%20options%0A✅%20Bulk%20pricing%20(if%20applicable)%0A%0AThank%20you!`}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-enhanced w-full py-3 px-4 bg-green-600 hover:bg-green-700 text-white text-center font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg"
