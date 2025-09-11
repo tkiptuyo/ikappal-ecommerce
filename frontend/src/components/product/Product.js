@@ -75,7 +75,7 @@ const Product = ({ product }) => {
         
         <div className="space-y-3">
           <a
-            href={`https://wa.me/254700000000?text=Hello%20iKappalSafety!%20I'm%20interested%20in%20${encodeURIComponent(product.name)}.%20Please%20send%20me%20pricing%20and%20availability%20information.`}
+            href={`https://wa.me/254710140890?text=Hello%20iKappalSafety!%20I'm%20interested%20in%20${encodeURIComponent(product.name)}.%20Please%20send%20me%20pricing%20and%20availability%20information.`}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-enhanced w-full py-3 px-4 bg-green-600 hover:bg-green-700 text-white text-center font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg"

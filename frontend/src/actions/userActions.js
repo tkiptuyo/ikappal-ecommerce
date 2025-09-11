@@ -93,11 +93,25 @@ export const register = (name, email, password, companyName, companyType, taxId,
       },
     };
 
-    const { data } = await axios.post(
-      '/api/users',
-      { name, email, password, companyName, companyType, taxId, phoneNumber, address },
-      config
-    );
+    // For now, simulate successful registration since backend is not available
+    const data = {
+      _id: Date.now().toString(),
+      name,
+      email,
+      token: 'demo-token-' + Date.now(),
+      isAdmin: false,
+      companyName,
+      companyType,
+      phoneNumber,
+      address
+    };
+
+    // Uncomment when backend is available:
+    // const { data } = await axios.post(
+    //   '/api/users',
+    //   { name, email, password, companyName, companyType, taxId, phoneNumber, address },
+    //   config
+    // );
 
     dispatch({
       type: USER_REGISTER_SUCCESS,
