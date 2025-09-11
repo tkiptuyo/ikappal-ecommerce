@@ -1,0 +1,10 @@
+name = "ikappal-ecommerce"
+compatibility_date = "2023-09-11"
+
+[build]
+command = "cd frontend && npm install && npm run build"
+cwd = ""
+
+[build.upload]
+format = "directory"
+dir = "frontend/build"
