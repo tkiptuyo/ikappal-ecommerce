@@ -28,7 +28,7 @@ A modern e-commerce platform for Personal Protective Equipment (PPE), laboratory
 ## 🏗 Cloudflare Pages Deployment
 
 ### Build Configuration
-- **Build Command**: `cd frontend && npm install && npm run build`
+- **Build Command**: `npm run build`
 - **Build Output Directory**: `frontend/build`
 - **Node.js Version**: 18.x
 
