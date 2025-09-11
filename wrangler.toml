@@ -1,6 +1,0 @@
-name = "ikappal-ecommerce"
-compatibility_date = "2023-09-11"
-pages_build_output_dir = "frontend/build"
-
-[build]
-command = "npm install && cd frontend && npm install && npm run build"
